@@ -15,5 +15,5 @@ A simple Firefox extension that allows you to change the background color of the
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/page-color-changer.git
+   git clone https://github.com/connectmusistic-prog/mozilla-browser-extenstion-page-color-changer.git
    cd page-color-changer
