@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Page Color Changer",
+  "version": "1.0.1",
+  "description": "Change the background color of the current page",
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": "icons/icon48.png"
+  },
+  "permissions": ["activeTab", "scripting"],
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "page-color-changer@example.com",
+      "strict_min_version": "109.0"
+    }
+  }
+}
